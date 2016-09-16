@@ -10,7 +10,7 @@
   },
   "scripts": {
     "bower": "bower install",
-    "build": "python setup.py js css"
+    "build": "node init && python setup.py js css"
   },
   "devDependencies": {
     "bower": "*",
